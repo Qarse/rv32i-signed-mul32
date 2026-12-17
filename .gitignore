@@ -1,0 +1,10 @@
+# Compiled test binaries & objects
+mul_s32_ref
+mul_s32_ref.exe
+*.exe
+*.out
+*.o
+
+# OS / editor files
+.DS_Store
+Thumbs.db
